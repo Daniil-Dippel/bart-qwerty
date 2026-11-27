@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /api/
+Disallow: /quotation/
+Disallow: /specification/
+Sitemap: https://bart-energy.com/sitemap.xml

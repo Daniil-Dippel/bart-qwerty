@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+# Demo collection. Production example: seo/robots-production.txt
